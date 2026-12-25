@@ -1,0 +1,16 @@
+{
+    "vocab_size": 847,
+    "embedding_dim": 128,
+    "encoder_units": 128,
+    "decoder_units": 128,
+    "max_source_length": 16,
+    "max_target_length": 49,
+    "decoder_steps": 48,
+    "special_tokens": {
+        "pad": 0,
+        "unk": 1,
+        "sos": 2,
+        "eos": 3
+    },
+    "seed": 42
+}

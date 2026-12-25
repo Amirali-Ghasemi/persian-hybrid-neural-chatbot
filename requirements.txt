@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+hazm==0.12.1
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+ipykernel
+streamlit
